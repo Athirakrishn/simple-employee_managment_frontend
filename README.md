@@ -1,1 +1,3 @@
-React + 
+React + React Bootstrap
+
+<!-- Bootswatch -->
